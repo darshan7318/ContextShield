@@ -1,0 +1,2 @@
+# Privacy
+ContextShield scans selected local files without a required network service. The application does not intentionally transmit scan content or implement telemetry. Reports contain filenames, hashes, findings and line numbers; review before sharing. DPAPI baselines contain protected path and content fingerprints. Reports and baselines are saved at user-selected locations. Windows and bundled runtimes have their own privacy behavior and policies. GitHub download and issue activity is governed by GitHub policies.
