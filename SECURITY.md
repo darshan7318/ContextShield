@@ -1,0 +1,2 @@
+# Security
+Report suspected vulnerabilities privately to the repository owner; do not post secrets, customer files or sensitive proofs in public issues. Preview only: no guaranteed response time. The scanner never intentionally executes inspected instructions. Heuristic false positives and negatives are expected; filesystem checks are best effort and not race-proof. DPAPI does not prevent same-user attacks or rollback. Unsigned binaries; verify hashes before use.
